@@ -6,6 +6,8 @@ server, which speaks OpenWeave to the Guard. This integration uses that server's
 local API.
 
 ## Install
+[![Open your Home Assistant instance and open a repository inside the Home Assistant Community Store.](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=Neomancer86&repository=Nest-Secure-Resurrection---Home-Assistant-Plugin-&category=integration)
+OR 
 1. Set up the server and pair the Guard and Detects, following its README.
 2. Copy `custom_components/nest_secure_local` into `<config>/custom_components/`.
 3. Restart Home Assistant.
@@ -24,7 +26,7 @@ local API.
 Passcodes, Nest Tag enrolment and sensor pairing stay in the server's setup page.
 
 ## Limits
-- Tested against a simulated server, not real Nest hardware.
 - Disarming needs your Nest passcode. Arming does not.
 - The API is plain HTTP: keep it on your own network.
 - Don't rely on this as your only protection against intrusion.
+- 
