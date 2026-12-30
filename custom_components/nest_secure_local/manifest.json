@@ -1,0 +1,11 @@
+{
+  "domain": "nest_secure_local",
+  "name": "Nest Secure (local)",
+  "codeowners": [],
+  "config_flow": true,
+  "documentation": "https://github.com/osahum/nest-secure-resurrection",
+  "integration_type": "hub",
+  "iot_class": "local_push",
+  "requirements": [],
+  "version": "0.2.0"
+}

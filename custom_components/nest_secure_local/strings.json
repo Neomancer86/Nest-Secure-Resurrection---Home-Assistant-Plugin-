@@ -1,0 +1,151 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Connect to your Nest Secure server",
+        "data": {
+          "url": "Server address",
+          "token": "Access token"
+        }
+      },
+      "reauth_confirm": {
+        "title": "Enter a new access token",
+        "data": {
+          "token": "Access token"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Cannot connect to the server",
+      "invalid_auth": "Access token rejected"
+    },
+    "abort": {
+      "already_configured": "Already set up",
+      "reauth_successful": "Token updated"
+    }
+  },
+  "entity": {
+    "sensor": {
+      "battery_voltage": {
+        "name": "Battery voltage"
+      },
+      "battery_temperature": {
+        "name": "Battery temperature"
+      },
+      "last_motion": {
+        "name": "Last motion"
+      },
+      "alarm_trigger": {
+        "name": "Alarm trigger"
+      },
+      "nest_tags": {
+        "name": "Nest Tags"
+      },
+      "last_seen": {
+        "name": "Last seen"
+      },
+      "battery_health": {
+        "name": "Battery health"
+      }
+    },
+    "binary_sensor": {
+      "problem": {
+        "name": "Problem"
+      },
+      "battery_degraded": {
+        "name": "Battery degraded"
+      }
+    },
+    "event": {
+      "activity": {
+        "name": "Activity"
+      }
+    },
+    "button": {
+      "motion_test_start": {
+        "name": "Start motion test"
+      },
+      "motion_test_stop": {
+        "name": "Stop motion test"
+      }
+    },
+    "switch": {
+      "arming_requires_auth": {
+        "name": "Passcode required to arm"
+      },
+      "motion_detection_enabled": {
+        "name": "Motion detection"
+      },
+      "pet_rejection_enabled": {
+        "name": "Pet rejection"
+      },
+      "bypass_feature_enabled": {
+        "name": "Sensor bypass"
+      },
+      "home_motion_enabled": {
+        "name": "Motion alarm in Home"
+      },
+      "away_motion_enabled": {
+        "name": "Motion alarm in Away"
+      },
+      "home_glass_break_enabled": {
+        "name": "Glass break in Home"
+      },
+      "away_glass_break_enabled": {
+        "name": "Glass break in Away"
+      },
+      "microphone_enabled": {
+        "name": "Microphone"
+      },
+      "quiet_open_enabled": {
+        "name": "Quiet open"
+      },
+      "motion_enabled": {
+        "name": "Motion sensing"
+      },
+      "home_enabled": {
+        "name": "Guard in Home"
+      },
+      "away_enabled": {
+        "name": "Guard in Away"
+      }
+    },
+    "select": {
+      "exit_allowance_sec": {
+        "name": "Exit delay (seconds)"
+      },
+      "prealarm_home_sec": {
+        "name": "Home entry delay (seconds)"
+      },
+      "prealarm_away_sec": {
+        "name": "Away entry delay (seconds)"
+      },
+      "chime_mode": {
+        "name": "Chime",
+        "state": {
+          "off": "Off",
+          "single": "Single",
+          "double": "Double"
+        }
+      },
+      "pathlight_mode": {
+        "name": "Pathlight",
+        "state": {
+          "off": "Off",
+          "low": "Low",
+          "medium": "Medium",
+          "high": "High"
+        }
+      },
+      "placement": {
+        "name": "Placement",
+        "state": {
+          "door": "Door",
+          "window": "Window",
+          "wall": "Wall",
+          "object": "Object"
+        }
+      }
+    }
+  }
+}
